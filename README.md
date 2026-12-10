@@ -1,2 +1,1 @@
-# Unslopify---A-Claude-Skill
-Claude skill that stops games, websites, text and UI from turning into AI slop: it checks for generic defaults, known AI tells and fake content before delivering.
+anti-ai-slop makes Claude catch "AI slop" while it works. Before building a game, site, app, text or artwork, it defines what makes the project specific. After building, it reviews the result against known tells: purple gradients and the Inter + three-card layout, em dashes and "not just X, but Y" phrasing, generic game loops, leftover placeholders and invented testimonials.
